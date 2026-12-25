@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>السؤال المختلف</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="السؤال المختلف">
+<meta name="claude:search" content="لعبة جماعية عربية للجوال يمرر فيها اللاعبون جهازاً واحداً، ويحصل بعضهم على سؤال مختلف قليلاً. يجيبون ثم يصوتون على المختلف وتحسب النقاط. تشبه ألعاب كشف المحتال.">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--h:235;color-scheme:light;--bg:hsl(var(--h) 65% 94%);--card:#fff;--ink:hsl(var(--h) 50% 18%);--mute:hsl(var(--h) 20% 40%);--main:hsl(var(--h) 65% 38%);--on:#fff;--odd:#ffcb3d;--line:hsl(var(--h) 50% 84%);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:
